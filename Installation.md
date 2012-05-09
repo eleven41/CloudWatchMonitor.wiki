@@ -1,3 +1,4 @@
+# Installation
 The installation is manual, but not too bad.
 1. On your EC2 instance, create a folder in your "C:\" root directory called "CloudWatchMonitor". You can make the folder anywhere, this is just an example.
 2. Unzip the binary package below into your new folder.
