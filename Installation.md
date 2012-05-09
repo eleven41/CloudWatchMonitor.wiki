@@ -9,8 +9,10 @@ The installation is manual, but not too bad.
 At this point, the monitor should be running in console mode. You should see it collecting data and submitting to Amazon CloudWatch. If you go to the CloudWatch portion of the Amazon AWS Management Console, you should start seeing metrics after a few minutes.
 
 If you would like to install this as a Windows service, please do the following:
+
 1. As administrator, execute "CloudWatchMonitor.exe -i". This will tell the service to self-install.
 2. Either reboot your instance, or navigate to Control Panel, Services to start your service. The service is called "CloudWatch Monitor".
 
 To uninstall the Windows service, please do the following:
+
 1. As administrator, execute "CloudWatchMonitor.exe -u". This will tell the service to self-uninstall.
